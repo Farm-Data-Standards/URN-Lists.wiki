@@ -8,7 +8,7 @@ A Farm Feature or Attribute SHALL be defined as a location. The [Animal Data Sta
 * Herd Testing Location identifier using the NZMS1 (1939 to 1975) map grid reference.
 
 For historic reasons, it will be necessary to support the interchange of data utilising all of these mechanisms. The Farm Data Standards therefore requires that location identifiers shall be prefixed with a URN namespace identifier. Acceptable URN namespaces for use in New Zealand location identifiers shall be:
-* urn:epc:id:sgln or
+* ``urn:epc:id:sgln`` or
 * a nzl: registered location namespace.
 
 For specific interchanges agreed between two parties, the parties may agree to exchange identifiers within a single namespace only, and dispense with the namespace prefix.

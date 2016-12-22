@@ -1,1 +1,1 @@
-Need help? Email us at info@datalinker.org.nz
+Need help? [Contact Us](http://www.farmdatastandards.org.nz/contact/)
